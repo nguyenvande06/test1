@@ -1,0 +1,42 @@
+button (Tag Selector) : Chọn tất cả các thẻ <button> có trong trang.
+.button (Class Selector) : Chọn tất cả các phần tử có thuộc tính class="button". Một trang có thể có nhiều class giống nhau.
+#button (ID Selector) : Chọn duy nhất một phần tử có thuộc tính id="button". ID là duy nhất trên một trang web.
+
+
+
+
+
+
+
+
+
+
+
+
+#btn-tinh {
+    /* 1. Nhóm Kích thước & Khoảng cách */
+    width: 150px;           /* Chiều rộng */
+    height: 40px;          /* Chiều cao */
+    padding: 10px 20px;    /* Khoảng cách từ chữ tới mép nút */
+    margin: 10px;          /* Khoảng cách từ nút tới các vật khác */
+
+    /* 2. Nhóm Màu sắc & Nền */
+    background-color: #007bff; /* Màu nền xanh */
+    color: white;              /* Màu chữ trắng */
+    border: none;              /* Xóa đường viền mặc định */
+    border-radius: 8px;        /* Bo tròn góc nút */
+
+    /* 3. Nhóm Chữ (Typography) */
+    font-size: 16px;       /* Cỡ chữ */
+    font-weight: bold;     /* Chữ đậm */
+    text-align: center;    /* Căn giữa chữ */
+
+    /* 4. Hiệu ứng chuột */
+    cursor: pointer;       /* Biến chuột thành hình bàn tay */
+    transition: 0.3s;      /* Làm hiệu ứng đổi màu mượt mà hơn */
+}
+
+/* Hiệu ứng khi di chuột vào (Hover) */
+#btn-tinh:hover {
+    background-color: #0056b3; /* Đổi màu đậm hơn khi rê chuột vào */
+}
