@@ -1,0 +1,4 @@
+tracker_type: bytetrack
+track_thresh: 0.25      # Giảm xuống 0.2-0.3 để bắt cả xe mờ/nhỏ
+track_buffer: 60        # Quan trọng nhất: Giữ ID trong 60 frame (thay vì 30) nếu mất dấu
+match_thresh: 0.8
